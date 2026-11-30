@@ -32,6 +32,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Mesh Design
 
+* Spe3DUp: Faithful Trajectory Distillation for Fast Image-to-3D Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.34141)
+
+* Target-Part Preference Optimization for Part-Aware 3D Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.30472)
+
 * Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain (Arxiv'26) [[Project]](https://dreamtechai.github.io/Direct3D-V3/) [[Paper]](https://arxiv.org/pdf/2611.26511) [[Code]](https://github.com/DreamTechAI/Direct3D-V3)
 
 * Sprint3D: Accelerating End-to-End 3D Asset Generation through Pipeline Optimization (Arxiv'26) [[Project]](https://alaya-lab.github.io/sprint3d/) [[Paper]](https://arxiv.org/pdf/2611.16701) [[Code]](https://github.com/AlayaLab/sprint3d)
@@ -108,9 +112,17 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Parametric Design
 
+* Controllable CAD Generation and Interactive Editing of Fluid Rotors (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.33617)
+
 * BRepA: Graph-Based B-Rep Pretraining for Unified CAD Understanding and Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.22903)
 
 * Bridging Tokens and Geometry: Token-wise 3D Supervision for CAD Generation (ICML'26) [[Paper]](https://proceedings.mlr.press/v306/guan26g.html) [[Code]](https://github.com/JumpJumpTigger-GYJ/A3PL)
+
+* SPADA: A Verifiable Test-Driven Agent for Controllable Parametric CAD Assembly Generation (ICML'26) [[Paper]](https://proceedings.mlr.press/v306/zheng26q.html)
+
+* Rethinking Human Intent-to-CAD: Parametric CAD Model Generation via Cooperative Multi-Task Alignment and Spatial-Aware Reinforcement Learning (ICML'26) [[Project]](https://zqwlearning.github.io/HiCAD/) [[Paper]](https://proceedings.mlr.press/v306/zhang26de.html) [[Code]](https://github.com/zqwlearning/HiCAD-Code)
+
+* Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding (ICML'26) [[Paper]](https://proceedings.mlr.press/v306/li26jd.html) [[Code]](https://github.com/JohanStackk/FutureCAD)
 
 * SurfScaff3D: Bridging Geometric and Semantic Representations for LLM-based 3D Object Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.11678)
 
@@ -300,6 +312,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Parametric Design
 
+* PreferenceScene: Personalized Indoor Scene Synthesis from Feedback (Arxiv'26) [[Project]](https://seongraenoh.github.io/preferencescene/) [[Paper]](https://arxiv.org/pdf/2611.32099)
+
+* RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis (Arxiv'26) [[Project]](https://3dlg-hcvc.github.io/RoomToken/) [[Paper]](https://arxiv.org/pdf/2611.30219)
+
 * ReflectScene: MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.23845)
 
 * SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2610.32978) [[Code]](https://github.com/Tinaliu0123/scenebloom)
@@ -366,6 +382,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
   
 ### Texture Design
 
+* Surf-Style: Surface-Based Scene Stylization (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.34062)
+
 * SceneHI: High-Resolution 3D-Consistent Scene Texturing with Controllable Illumination (ECCV'26) [[Paper]](https://arxiv.org/pdf/2609.10363)
 
 * RoomPainter: View-Integrated Diffusion for Consistent Indoor Scene Texturing (CVPR'25) [[Paper]](https://openaccess.thecvf.com/content/CVPR2025/papers/Huang_RoomPainter_View-Integrated_Diffusion_for_Consistent_Indoor_Scene_Texturing_CVPR_2025_paper.pdf)
@@ -381,6 +399,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 ## City Scale
 
 ### Mesh Design
+
+* WorldBridge: Bridging Scattered Views for Coherent 3D World Generation (Arxiv'26) [[Project]](https://davidyan2001.github.io/WorldBridge/) [[Paper]](https://arxiv.org/pdf/2611.34079)
 
 * World-delta: Continually Integrating Observations for Incremental 3D Scene Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.25802)
 
