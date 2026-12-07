@@ -1,7 +1,7 @@
 # Awesome-AIGC4AEC
 Collecting papers about **potential** AIGC applications in the AEC industry.
 
-![Awesome](https://awesome.re/badge.svg) ![Version](https://img.shields.io/badge/Version-1.0-ff69b4.svg) ![LastUpdated](https://img.shields.io/badge/LastUpdated-2026.11-lightgrey.svg) ![Topic](https://img.shields.io/badge/Topic-AIGC--For--AEC--Industry-yellow.svg?logo=github)
+![Awesome](https://awesome.re/badge.svg) ![Version](https://img.shields.io/badge/Version-1.0-ff69b4.svg) ![LastUpdated](https://img.shields.io/badge/LastUpdated-2026.12-lightgrey.svg) ![Topic](https://img.shields.io/badge/Topic-AIGC--For--AEC--Industry-yellow.svg?logo=github)
 
 This is an awesome list of **potential** AIGC applications in the AEC industry. Wish it could be helpful for both academia and industry. (Still updating)
 
@@ -31,6 +31,12 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 ## Object Scale
 
 ### Mesh Design
+
+* TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation (Arxiv'26) [[Project]](https://seven7sun.github.io/TopoRefine/) [[Paper]](https://arxiv.org/pdf/2612.05606)
+
+* BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.04855) [[Code]](https://github.com/SalesforceAIResearch/BLIP-3D)
+
+* SimSure: Towards Behavior Guarantees for Interactive 3D Assets (Arxiv'26) [[Project]](https://sjauhri.github.io/simsure/) [[Paper]](https://arxiv.org/pdf/2612.04156)
 
 * Spe3DUp: Faithful Trajectory Distillation for Fast Image-to-3D Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.34141)
 
@@ -112,6 +118,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Parametric Design
 
+* VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.02631)
+
 * Controllable CAD Generation and Interactive Editing of Fluid Rotors (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.33617)
 
 * BRepA: Graph-Based B-Rep Pretraining for Unified CAD Understanding and Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.22903)
@@ -179,6 +187,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 * How Can Large Language Models Help Humans in Design and Manufacturing? (Arxiv'23) [[Paper]](https://arxiv.org/pdf/2307.14377)
 
 ### Texture Design
+
+* SteerSlider: Continuous Appearance Editing of 3D Assets (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.01602)
 
 * One Code per Material: Neural Representation and Generation of Measured BTFs (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.20948)
 
@@ -312,6 +322,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Parametric Design
 
+* Spatial Precedent as Generative Resource: A Retrieval and Adaptation Framework for Residential Floor Plan Design (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.00528)
+
 * PreferenceScene: Personalized Indoor Scene Synthesis from Feedback (Arxiv'26) [[Project]](https://seongraenoh.github.io/preferencescene/) [[Paper]](https://arxiv.org/pdf/2611.32099)
 
 * RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis (Arxiv'26) [[Project]](https://3dlg-hcvc.github.io/RoomToken/) [[Paper]](https://arxiv.org/pdf/2611.30219)
@@ -399,6 +411,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 ## City Scale
 
 ### Mesh Design
+
+* EditableWorlds: Editing Infinite Diffusion Worlds Without Retraining (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.05581)
+
+* Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.04915)
 
 * WorldBridge: Bridging Scattered Views for Coherent 3D World Generation (Arxiv'26) [[Project]](https://davidyan2001.github.io/WorldBridge/) [[Paper]](https://arxiv.org/pdf/2611.34079)
 
