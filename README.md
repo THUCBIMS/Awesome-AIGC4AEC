@@ -32,6 +32,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Mesh Design
 
+* AtlasField: Learning Textured 3D Assets as Continuous Atlases (Arxiv'26) [[Project]](https://slava.graphics/atlasfield/) [[Paper]](https://arxiv.org/pdf/2612.08203)
+
+* Mesh BDF: Barycentric Dominance Field for 3D Native Mesh Generation (NeurIPS'26) [[Project]](https://gaochao-s.github.io/pages/MeshBDF/) [[Paper]](https://arxiv.org/pdf/2606.31777) [[Code]](https://github.com/gaochao-s/MeshBDF)
+
 * TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation (Arxiv'26) [[Project]](https://seven7sun.github.io/TopoRefine/) [[Paper]](https://arxiv.org/pdf/2612.05606)
 
 * BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.04855) [[Code]](https://github.com/SalesforceAIResearch/BLIP-3D)
@@ -117,6 +121,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 * Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets (Arxiv'25) [[Paper]](https://arxiv.org/pdf/2505.07747) [[Code]](https://github.com/stepfun-ai/Step1X-3D)
 
 ### Parametric Design
+
+* Code Any Shape: Feedforward 3D Program Generation from a Single Image (Arxiv'26) [[Project]](https://dyfcalid.github.io/code-any-shape/) [[Paper]](https://arxiv.org/pdf/2612.11712)
+
+* CADeau: Multimodal Generation of CAD Models from Text and Images (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.10754)
 
 * VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.02631)
 
@@ -322,6 +330,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Parametric Design
 
+* HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation (NeurIPS'26) [[Project]](https://holocode3d.github.io/) [[Paper]](https://arxiv.org/pdf/2612.11499) [[Code]](https://github.com/holocode3d/HoloCode)
+
+* CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.05197)
+
 * Spatial Precedent as Generative Resource: A Retrieval and Adaptation Framework for Residential Floor Plan Design (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.00528)
 
 * PreferenceScene: Personalized Indoor Scene Synthesis from Feedback (Arxiv'26) [[Project]](https://seongraenoh.github.io/preferencescene/) [[Paper]](https://arxiv.org/pdf/2611.32099)
@@ -411,6 +423,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 ## City Scale
 
 ### Mesh Design
+
+* Planopolis: From a Single Layout to a Realistic 3D Urban World (Arxiv'26) [[Project]](https://cvlab-kaist.github.io/Planopolis/) [[Paper]](https://arxiv.org/pdf/2612.16851) [[Code]](https://github.com/cvlab-kaist/Planopolis)
 
 * EditableWorlds: Editing Infinite Diffusion Worlds Without Retraining (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.05581)
 
