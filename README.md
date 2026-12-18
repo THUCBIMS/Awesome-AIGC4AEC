@@ -27,6 +27,7 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 * HunyuanWorld: Tencent's open-source 3D world generation project for creating immersive, explorable, and interactive 3D environments from text or images. [[Project]](https://3d.hunyuan.tencent.com/sceneTo3D) [[Code]](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0)
 
+* CADground: Open-source 3D agent harness that gives AI agents a virtual drone to inspect and measure real-world scans and reconstruct editable CAD geometry. [[Code]](https://github.com/flatlogic/cadground) [[Example]](https://github.com/flatlogic/cadground/blob/master/docs/first-measurement.md)
 
 ## Object Scale
 
