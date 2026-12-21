@@ -33,6 +33,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Mesh Design
 
+* E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.27926)
+
+* SILSA: Sliding-Window Slice Latents for Topology-Preserving High-Resolution 3D Generation (NeurIPS'26) [[Paper]](https://arxiv.org/pdf/2610.02201)
+
 * AtlasField: Learning Textured 3D Assets as Continuous Atlases (Arxiv'26) [[Project]](https://slava.graphics/atlasfield/) [[Paper]](https://arxiv.org/pdf/2612.08203)
 
 * Mesh BDF: Barycentric Dominance Field for 3D Native Mesh Generation (NeurIPS'26) [[Project]](https://gaochao-s.github.io/pages/MeshBDF/) [[Paper]](https://arxiv.org/pdf/2606.31777) [[Code]](https://github.com/gaochao-s/MeshBDF)
@@ -53,7 +57,7 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 * JoVox: Joint Hierarchical Flow Matching for Lightweight Voxel Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.10690)
 
-* ArtCrafter: Feed-Forward Generation of Articulated 3D Object with Analytic Joint Derivation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.07658)
+* ArtCrafter: Feed-Forward Generation of Articulated 3D Object with Analytic Joint Derivation (NeurIPS'26) [[Paper]](https://arxiv.org/pdf/2611.07658)
 
 * SeMo3D: Unifying 3D Generation, Editing, and Completion via Selective Modeling (Arxiv'26) [[Project]](https://xiaokunsun.github.io/SeMo3D.github.io/) [[Paper]](https://arxiv.org/pdf/2611.02568)
 
@@ -122,6 +126,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 * Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets (Arxiv'25) [[Paper]](https://arxiv.org/pdf/2505.07747) [[Code]](https://github.com/stepfun-ai/Step1X-3D)
 
 ### Parametric Design
+
+* Articraft: An Agentic System for Scalable Articulated 3D Asset Generation (NeurIPS'26) [[Paper]](https://arxiv.org/pdf/2605.15187) [[Code]](https://github.com/mattzh72/articraft)
 
 * Code Any Shape: Feedforward 3D Program Generation from a Single Image (Arxiv'26) [[Project]](https://dyfcalid.github.io/code-any-shape/) [[Paper]](https://arxiv.org/pdf/2612.11712)
 
@@ -273,6 +279,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Mesh Design
 
+* SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing (Arxiv'26) [[Project]](https://leokeber.github.io/projects/SceneRoll/) [[Paper]](https://arxiv.org/pdf/2612.29054)
+
 * SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.11087)
 
 * Bri3D: Bridging the Object-Scene Gap in Single-Image 3D Generation via Scene-Anchor (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2611.07961)
@@ -330,6 +338,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 * Ctrl-Room: Controllable Text-to-3D Room Meshes Generation with Layout Constraints (Arxiv'23) [[Paper]](https://arxiv.org/pdf/2310.03602v1)
 
 ### Parametric Design
+
+* PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.27304)
+
+* CoReGen: Coupled Planning and Hierarchical Revision for Physically Interactive Building-Scale Scene Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.21056)
 
 * HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation (NeurIPS'26) [[Project]](https://holocode3d.github.io/) [[Paper]](https://arxiv.org/pdf/2612.11499) [[Code]](https://github.com/holocode3d/HoloCode)
 
