@@ -33,6 +33,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Mesh Design
 
+* From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets (Arxiv'26) [[Project]](https://yinoqifu00.github.io/parts-to-sim/) [[Paper]](https://arxiv.org/pdf/2612.39800)
+
+* BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.33031) [[Code]](https://github.com/sig-pku/BvhMesh)
+
 * E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.27926)
 
 * SILSA: Sliding-Window Slice Latents for Topology-Preserving High-Resolution 3D Generation (NeurIPS'26) [[Paper]](https://arxiv.org/pdf/2610.02201)
@@ -126,6 +130,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 * Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets (Arxiv'25) [[Paper]](https://arxiv.org/pdf/2505.07747) [[Code]](https://github.com/stepfun-ai/Step1X-3D)
 
 ### Parametric Design
+
+* Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation (ICML'26) [[Paper]](https://arxiv.org/pdf/2602.03045) [[Code]](https://github.com/BoYuanVisionary/Pro-CAD)
 
 * Articraft: An Agentic System for Scalable Articulated 3D Asset Generation (NeurIPS'26) [[Paper]](https://arxiv.org/pdf/2605.15187) [[Code]](https://github.com/mattzh72/articraft)
 
@@ -339,6 +345,10 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 
 ### Parametric Design
 
+* World2Code: Rethinking the Role of Video Diffusion in Code World Models (Arxiv'26) [[Project]](https://kevinwang363.github.io/World2Code/) [[Paper]](https://arxiv.org/pdf/2612.41084)
+
+* ElasticFit: Fit-Aware 3D Object Insertion via VLM Reasoning and Generative Adaptation (NeurIPS'26) [[Paper]](https://arxiv.org/pdf/2610.07460)
+
 * PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.27304)
 
 * CoReGen: Coupled Planning and Hierarchical Revision for Physically Interactive Building-Scale Scene Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.21056)
@@ -436,6 +446,8 @@ High-impact foundation models, agentic tools, and open-source 3D generation proj
 ## City Scale
 
 ### Mesh Design
+
+* Caladan: Multimodal 3D World Generation (Arxiv'26) [[Paper]](https://arxiv.org/pdf/2612.32502)
 
 * Planopolis: From a Single Layout to a Realistic 3D Urban World (Arxiv'26) [[Project]](https://cvlab-kaist.github.io/Planopolis/) [[Paper]](https://arxiv.org/pdf/2612.16851) [[Code]](https://github.com/cvlab-kaist/Planopolis)
 
